@@ -1,0 +1,22 @@
+class Student:
+    def __init__(self, first, last, district, credits):
+        self.first = first
+        self.last = last
+        self.district = district
+        self.credits = credits
+
+    def fullname(self):
+        return self.first + " " + self.last
+
+    def tuition(self):
+        if self.district == "I":
+            return self.credits * 250
+        else:
+            return self.credits * 500
+
+
+student1 = Student("Diego", "Fonseca", "I", 12)
+student2 = Student("John", "Smith", "O", 12)
+
+print(student1.fullname(), student1.tuition())
+print(student2.fullname(), student2.tuition())

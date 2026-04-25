@@ -1,0 +1,23 @@
+class Employee:
+    def __init__(self, first, last, pay):
+        self.first = first
+        self.last = last
+        self.pay = pay
+        self.email = first + "." + last + "@company.com"
+
+    def fullname(self):
+        return self.first + " " + self.last
+
+    def calculate_bonus(self, rate):
+        return self.pay * rate
+
+
+emp1 = Employee("Diego", "Fonseca", 60000)
+
+print("Employee Name:", emp1.fullname())
+print("Email:", emp1.email)
+
+bonus_rate = 0.10
+bonus = emp1.calculate_bonus(bonus_rate)
+
+print("Bonus:", bonus)
